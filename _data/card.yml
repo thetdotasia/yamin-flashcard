@@ -3863,7 +3863,7 @@
   voice: "loud-mp3.mp3"
 
 - en: "Relaxed"
-  mm: "အနားယူသော"
+  mm: "စိတ်လက်ပေါ့ပါးသော"
   img: "relaxed-image.jpg"
   type: "Adjective"
   unit: "Unit 11"
@@ -3991,7 +3991,7 @@
   voice: "teammate-mp3.mp3"
 
 - en: "Tradition"
-  mm: "ထွက်ခွာသည်"
+  mm: "ရိုးရာဓလေ့"
   img: "tradition-image.jpg"
   type: "Noun"
   unit: "Unit 11"
@@ -4007,7 +4007,7 @@
   voice: "shoulder-mp3.mp3"
 
 - en: "Community"
-  mm: "လူထု"
+  mm: "ရပ်ရွာလူထု"
   img: "community-image.jpg"
   type: "Noun"
   unit: "Unit 11"
@@ -4063,7 +4063,7 @@
   voice: "suggestion-mp3.mp3"
 
 - en: "Purpose"
-  mm: "အနားယူသော"
+  mm: "ရည်ရွယ်ချက်"
   img: "purpose-image.jpg"
   type: "Noun"
   unit: "Unit 11"
